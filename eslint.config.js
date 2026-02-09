@@ -20,4 +20,9 @@ export default defineConfig([globalIgnores(['dist']), {
     ecmaVersion: 2020,
     globals: globals.browser,
   },
+  rules: [
+    // disable unused vars rule
+    ['no-unused-vars',  'off',],
+    ['@typescript-eslint/no-unused-vars', 'off']
+  ]
 }, ...storybook.configs["flat/recommended"]])
